@@ -36,6 +36,7 @@ using $http.get(), ‘x’ is the keyword given by the user in the browser.</p>
 <pre>     var data1 = JSON.parse(body);
     var data2 = JSON.stringify(data1);
     fs.writeFileSync('d3_js/treeData.json',data2,'utf8');</pre>
+<p>fs.writeFileSync is to write the data into external JSON file 'treeData.json'</p>
 <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/LAB%203/documents/friendlist_app.png">
 </body>
 </html>
