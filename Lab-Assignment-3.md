@@ -33,6 +33,9 @@ using $http.get(), ‘x’ is the keyword given by the user in the browser.</p>
 <h4>Bearer key:</h4> <p>AAAAAAAAAAAAAAAAAAAAACT94gAAAAAA0LKd4PbcKFUcqiCDjpSsrTY%2BrCU%3DkAF9tjOBQmerwgs2umcjWMWPXVZ9fMwlegahRKt548fXjEQqv1</p>
 <p>Below is the code snippet to get the friend list using bearer key.</p>
 <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/LAB%203/documents/json_script.png"><br>
+<pre>     var data1 = JSON.parse(body);
+    var data2 = JSON.stringify(data1);
+    fs.writeFileSync('d3_js/treeData.json',data2,'utf8');</pre>
 <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/LAB%203/documents/friendlist_app.png">
 </body>
 </html>
