@@ -18,8 +18,12 @@
 <p>Created an application which recognizes the emotion and age of a person using Kairos API.</p>
 <p>App ID: f6e6154f</p>
 <p>Key: 9190b138edea6dec064c7d53481769f0</p>
-<img src=""/><br>
-<img src=""><br>
-<img src=""><br>
+<p>On clicking take picture, picture can be captured</p>
+<p>Added dependencies to access and take the picture <b>implementation 'com.ibm.watson.developer_cloud:android-sdk:0.4.2'</b></p>
+
+<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_lab_2/pics/Screenshot_20180425-232452.jpg"/>
+<br>
+<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_lab_2/pics/Screenshot_20180425-232737.jpg"/><br>
+<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_lab_2/pics/Screenshot_20180425-233233.jpg"><br>
 </body>
 </html>
