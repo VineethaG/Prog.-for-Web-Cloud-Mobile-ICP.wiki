@@ -19,6 +19,9 @@
 <p>App ID: f6e6154f</p>
 <p>Key: 9190b138edea6dec064c7d53481769f0</p>
 
-
+<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_lab_2/pics/Screenshot_20180425-232452.jpg"/>
+<br>
+<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_lab_2/pics/Screenshot_20180425-232737.jpg"/><br>
+<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_lab_2/pics/Screenshot_20180425-233233.jpg"><br>
 </body>
 </html>
