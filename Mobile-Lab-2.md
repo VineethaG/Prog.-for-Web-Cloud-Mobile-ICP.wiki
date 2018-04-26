@@ -14,7 +14,11 @@
 <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_lab_2/pics/pic2.jpeg"/>
 <p>On clicking start count, number of steps will be detected on hands and hips movement of a person and on clicking stop count it will stops counting.</p>
 <br><br>
-<h2>Part 2: Step Counter App</h2>
+<h2>Part 2: Face Detection App</h2>
+<p>Created an application which recognizes the emotion and age of a person using Kairos API.</p>
+<p>App ID: f6e6154f</p>
+<p>Key: 9190b138edea6dec064c7d53481769f0</p>
+
 
 </body>
 </html>
