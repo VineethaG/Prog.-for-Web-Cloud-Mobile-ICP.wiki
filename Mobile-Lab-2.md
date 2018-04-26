@@ -19,8 +19,8 @@
 <p>App ID: f6e6154f</p>
 <p>Key: 9190b138edea6dec064c7d53481769f0</p>
 <p>On clicking take picture, picture can be captured</p>
-<p>Added dependencies to access and take the picture <b>implementation 'com.ibm.watson.developer_cloud:android-sdk:0.4.2'</b></p>
-
+<p>Added dependencies to access and take the picture <b>implementation 'com.ibm.watson.developer_cloud:android-sdk:0.4.2'</b></p><br>
+<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_lab_2/pics/kairos%20API.png"/><br><br><br>
 <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_lab_2/pics/Screenshot_20180425-232452.jpg"/>
 <br>
 <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_lab_2/pics/Screenshot_20180425-232737.jpg"/><br>
