@@ -34,7 +34,7 @@ when uses login to his account.</p>
 <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/SpeechToText2.jpeg" width="50%"><br>
 <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/SpeechToText_SQLlite.jpeg" width="50%"><br>
 <b>Retrieving existing information for database:<b>
-<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/SpeechToText_SQLlite_existing_user.png" width="50%"><br>
+<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/SpeechToText_SQLlite_existing_user.png" ><br>
 <b>Text to Speech:<b>
 <img src="<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/SpeechToText_SQLlite_existing_user.png" width="50%"><br>" width="50%"><br>
  <p>Text input is inserted into the database or else data will be upadated. User can be able to hear the respose given by taping the mic.<p>
