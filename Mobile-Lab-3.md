@@ -1,6 +1,6 @@
 <html>
 <body>
-<h1 align="center">LAb Assignment 3</h1>
+<h1 align="center">Lab Assignment 3</h1>
 <h4>Team Members<h4> 
 <p>Member 1: Vineetha Gummadi, Class ID: 43</p>
 <p>Member 2: Akhil Beerelli, Class ID: 5</p>
