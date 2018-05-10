@@ -11,7 +11,7 @@
 <p>d) Firebase</p>
 <p>We used firebase for login authentication and rating feature and SQLite for insertion and retrieval Speech to text and text to speech</p>
 <b>Welcome Page:</p><br>
-<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/Welcome.jpeg"   ><br>
+<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/Welcome.jpeg" width="50%"  ><br>
 <h4>Used Firebase for Authentication:</h4>
 <h4>Registration:</h4>
 <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/fireBase_Auth.png"><br>
@@ -20,18 +20,18 @@
     
 <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/Register_already_exists.png">   <br>
 
-<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/login2.jpeg" >   <br>
+<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/login2.jpeg" width="50%"  >   <br>
          
 <b>Index Page with Rating Feature:<b>
 <p>Oncliking submit rating will be stored in firebase Realtime Database and rating will be retrieved 
 when uses login to his account.</p>
-<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/Rating.jpeg" ><br>
+<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/Rating.jpeg" width="50%" ><br>
 <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/Rating_code.png" ><br>
 <b>Speech To Text:</b>
 <p>It will ask to tell about yourself and when user clicks on mic, result will be saved in SQLite and whenever user updates “About Yourself” data will be updated</p>
    
- <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/SpeechToTect.jpeg" ><br>
-<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/SpeechToText2.jpeg" ><br>
+ <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/SpeechToTect.jpeg" width="50%" ><br>
+<img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/SpeechToText2.jpeg" width="50%" ><br>
 <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/SpeechToText_SQLlite.jpeg" ><br>
 <b>Retrieving existing information for database:<b>
 <img src="https://github.com/VineethaG/Prog.-for-Web-Cloud-Mobile-ICP/blob/master/Mobile_Lab_3/documentation/pictutes/SpeechToText_SQLlite_existing_user.png" ><br>
